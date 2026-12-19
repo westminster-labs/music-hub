@@ -1,6 +1,6 @@
 # Music hub
 
-Annotated sheet music with the letter name of every note in blue, plus a follow-along player (shaded current bar, notes light up, auto-scroll, speed control, repeat bars).
+Annotated sheet music with the letter name of every note in blue, a follow-along player (shaded current bar, notes light up, auto-scroll, speed control, repeat bars), and finger or Apple Pencil drawing for your own notes (saved on the device).
 
 Pieces:
 - Beethoven, Moonlight Sonata, 1st movement (complete, from the public-domain Durand 1915 edition)
