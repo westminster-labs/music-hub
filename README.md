@@ -1,0 +1,9 @@
+# Music hub
+
+Annotated sheet music with the letter name of every note in blue, plus a follow-along player (shaded current bar, notes light up, auto-scroll, speed control, repeat bars).
+
+Pieces:
+- Beethoven, Moonlight Sonata, 1st movement (complete, from the public-domain Durand 1915 edition)
+- Jingle Bells, easy piano chorus in C
+
+Served as a single static page (`index.html`) via GitHub Pages.
